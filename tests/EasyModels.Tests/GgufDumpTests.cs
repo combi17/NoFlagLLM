@@ -22,6 +22,6 @@ public class GgufDumpTests
             }
             catch (Exception ex) { lines.Add($"== {Path.GetFileName(f)} ERROR {ex.Message}"); }
         }
-        File.WriteAllLines(Path.Combine(Path.GetTempPath(), "ez-gguf-dump.txt"), lines);
+        File.WriteAllLines(Path.Combine(Path.GetTempPath(), "noflag-gguf-dump.txt"), lines);
     }
 }

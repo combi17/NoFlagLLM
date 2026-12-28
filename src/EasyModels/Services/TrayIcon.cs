@@ -34,7 +34,7 @@ public sealed class TrayIcon : IDisposable
     HwndSource? _source;
     IntPtr _hIcon;
     bool _added;
-    string _tooltip = "EZ Local";
+    string _tooltip = "NoFlagLLM";
 
     public Func<string>? StatusLineProvider { get; set; }
     public Func<IReadOnlyList<Preset>>? QuickLaunchProvider { get; set; }
@@ -89,7 +89,7 @@ public sealed class TrayIcon : IDisposable
     void EnsureWindow()
     {
         if (_source is not null) return;
-        var p = new HwndSourceParameters("EZLocalTrayHost") { Width = 0, Height = 0, WindowStyle = 0 };
+        var p = new HwndSourceParameters("NoFlagLLMTrayHost") { Width = 0, Height = 0, WindowStyle = 0 };
         _source = new HwndSource(p);
         _source.AddHook(WndProc);
     }
@@ -177,7 +177,7 @@ public sealed class TrayIcon : IDisposable
             menu.Items.Add(new Separator());
         }
 
-        var show = new MenuItem { Header = "Show EZ Local" };
+        var show = new MenuItem { Header = "Show NoFlagLLM" };
         show.Click += (_, _) => ShowRequested?.Invoke();
         menu.Items.Add(show);
 

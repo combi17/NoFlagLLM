@@ -83,7 +83,7 @@ public partial class MainViewModel : ObservableObject
             var matched = ModelMatcher.Find(request.Model, Models.All.ToList(), cur?.Preset);
 
             if (matched is null && cur is null)
-                return new(false, null, 503, $"No model is running in EZ Local, and no preset matches \"{request.Model}\".");
+                return new(false, null, 503, $"No model is running in NoFlagLLM, and no preset matches \"{request.Model}\".");
 
             // The requested preset is already running or loading, or the name is unknown (e.g. "local"): use what runs.
             if (cur is not null && (matched is null || cur.Preset.Id == matched.Id))

@@ -3,7 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:vm="clr-namespace:EasyModels.ViewModels"
         xmlns:v="clr-namespace:EasyModels.Views"
-        Title="EZ Local" Icon="/Assets/app.ico" Width="1200" Height="780" MinWidth="1000" MinHeight="680"
+        Title="NoFlagLLM" Icon="/Assets/app.ico" Width="1200" Height="780" MinWidth="1000" MinHeight="680"
         WindowStartupLocation="CenterScreen"
         Background="{StaticResource WindowBrush}" Foreground="{StaticResource TextBrush}"
         FontFamily="{StaticResource UiFont}" FontSize="14"

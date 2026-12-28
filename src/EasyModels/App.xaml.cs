@@ -10,7 +10,7 @@ public partial class App : Application
     {
         base.OnStartup(e);
 
-        // EasyModels.exe --snapshot <folder>: draw every screen to PNG off-screen and exit (for checking the look
+        // NoFlagLLM.exe --snapshot <folder>: draw every screen to PNG off-screen and exit (for checking the look
         // without taking over the desktop). Use EASYMODELS_DATA to point it at a throwaway data folder.
         var i = Array.IndexOf(e.Args, "--snapshot");
         if (i >= 0)
@@ -29,7 +29,7 @@ public partial class App : Application
         if (e.Args.Contains("--minimized")) MainWindow.WindowState = WindowState.Minimized;
         MainWindow.Show();
 
-        // EasyModels.exe --launch "<preset name>": start that preset straight away (handy for desktop shortcuts).
+        // NoFlagLLM.exe --launch "<preset name>": start that preset straight away (handy for desktop shortcuts).
         var li = Array.IndexOf(e.Args, "--launch");
         if (li >= 0 && li + 1 < e.Args.Length)
         {

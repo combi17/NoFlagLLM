@@ -17,7 +17,7 @@ public sealed class Engine
     public string ExePath { get; set; } = "";
 }
 
-/// <summary>Contents of %LOCALAPPDATA%\EZLocal\settings.json. Local to this PC.</summary>
+/// <summary>Contents of %LOCALAPPDATA%\NoFlagLLM\settings.json. Local to this PC.</summary>
 public sealed class AppSettings
 {
     public const string DefaultModelsFolder = @"C:\llama\models";

@@ -72,8 +72,8 @@ public partial class MainWindow : Window
     {
         if (_tray is null) return;
         var tip = _vm.Running.HasServer && _vm.Running.IsActive
-            ? $"EZ Local — {_vm.Running.PresetName} ({_vm.Running.StatusText})"
-            : "EZ Local — idle";
+            ? $"NoFlagLLM — {_vm.Running.PresetName} ({_vm.Running.StatusText})"
+            : "NoFlagLLM — idle";
         _tray.SetTooltip(tip);
     }
 

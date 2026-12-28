@@ -48,7 +48,7 @@ public class FitTests
             var tag = await FitCheck.CheckAsync(p, engine, gpu is { } g ? g.Total - g.Used : null);
             lines.Add($"{p.Name}: llama {exact?.MiB:0} (rough={exact?.Rough}) | header {rough:0} (kv {kv:0}) | {tag.Label}: {tag.Detail}");
         }
-        File.WriteAllLines(Path.Combine(Path.GetTempPath(), "ez-fit-report.txt"), lines);
+        File.WriteAllLines(Path.Combine(Path.GetTempPath(), "noflag-fit-report.txt"), lines);
     }
 }
 

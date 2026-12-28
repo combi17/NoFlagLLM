@@ -7,14 +7,14 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>EasyModels</RootNamespace>
-    <AssemblyName>EZLocal</AssemblyName>
-    <Product>EZ Local</Product>
-    <Version>0.1.0</Version>
+    <AssemblyName>NoFlagLLM</AssemblyName>
+    <Product>NoFlagLLM</Product>
+    <Version>0.1.1</Version>
     <!-- Single-file publish: compress the bundle so the .exe stays a reasonable size. -->
     <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
     <DebugType>embedded</DebugType>
     <!-- Keep the build folder (and the Windows user name in it) out of the published .exe. -->
-    <PathMap>$(MSBuildProjectDirectory)=/ezlocal</PathMap>
+    <PathMap>$(MSBuildProjectDirectory)=/noflagllm</PathMap>
     <EnableSourceLink>false</EnableSourceLink>
     <ApplicationIcon>Assets\app.ico</ApplicationIcon>
   </PropertyGroup>

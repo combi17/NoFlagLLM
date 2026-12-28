@@ -6,7 +6,7 @@ namespace EasyModels.Tests;
 /// <summary>PLAN step 12a: first-start setup, folder scanning and smart preset defaults.</summary>
 public class SetupTests : IDisposable
 {
-    readonly string _dir = Path.Combine(Path.GetTempPath(), "ezlocal-setup-" + Guid.NewGuid().ToString("N"));
+    readonly string _dir = Path.Combine(Path.GetTempPath(), "noflagllm-setup-" + Guid.NewGuid().ToString("N"));
 
     public SetupTests() => Directory.CreateDirectory(_dir);
 

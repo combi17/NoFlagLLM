@@ -148,7 +148,7 @@ public sealed class StatsProxy : IAsyncDisposable
             if (!sw.Ready || sw.EnginePort is null)
             {
                 lease?.Dispose();
-                await WriteJsonErrorAsync(ctx, sw.StatusCode, sw.ErrorMessage ?? "No model is running in EZ Local.");
+                await WriteJsonErrorAsync(ctx, sw.StatusCode, sw.ErrorMessage ?? "No model is running in NoFlagLLM.");
                 return;
             }
             upstream = new Uri($"http://127.0.0.1:{sw.EnginePort.Value}");
@@ -161,7 +161,7 @@ public sealed class StatsProxy : IAsyncDisposable
                 catch (OperationCanceledException) { return; }
                 if (lease is null)
                 {
-                    await WriteJsonErrorAsync(ctx, 503, "EZ Local is switching to another model.");
+                    await WriteJsonErrorAsync(ctx, 503, "NoFlagLLM is switching to another model.");
                     return;
                 }
             }
@@ -203,7 +203,7 @@ public sealed class StatsProxy : IAsyncDisposable
                     return;
                 }
             }
-            await WriteJsonErrorAsync(ctx, 503, "No model is running in EZ Local.");
+            await WriteJsonErrorAsync(ctx, 503, "No model is running in NoFlagLLM.");
             return;
         }
 

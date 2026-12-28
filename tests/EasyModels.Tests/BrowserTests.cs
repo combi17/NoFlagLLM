@@ -13,7 +13,7 @@ namespace EasyModels.Tests;
 /// <summary>PLAN step 14: Hugging Face search, remote GGUF header range reads, fit tags, resumable SHA-256 downloads.</summary>
 public class BrowserTests : IDisposable
 {
-    readonly string _dir = Path.Combine(Path.GetTempPath(), "ezlocal-browser-" + Guid.NewGuid().ToString("N"));
+    readonly string _dir = Path.Combine(Path.GetTempPath(), "noflagllm-browser-" + Guid.NewGuid().ToString("N"));
 
     public BrowserTests() => Directory.CreateDirectory(_dir);
 

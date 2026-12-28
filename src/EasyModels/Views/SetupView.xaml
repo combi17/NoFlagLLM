@@ -35,7 +35,7 @@
             <DockPanel>
                 <TextBlock DockPanel.Dock="Right" Text="{Binding StepCounter}" Style="{StaticResource Mono}"
                            Foreground="{StaticResource MutedBrush}" VerticalAlignment="Center" />
-                <TextBlock Text="Welcome to EZ Local" Style="{StaticResource ScreenTitle}" />
+                <TextBlock Text="Welcome to NoFlagLLM" Style="{StaticResource ScreenTitle}" />
             </DockPanel>
             <TextBlock Text="A quick setup to find your engines and models. You can change everything in Settings later."
                        Style="{StaticResource Muted}" Margin="0,6,0,24" />
@@ -145,7 +145,7 @@
             <Border Style="{StaticResource Panel}" Visibility="{Binding IsStep2, Converter={StaticResource Vis}}">
                 <StackPanel>
                     <TextBlock Text="Where do you keep your models?" Style="{StaticResource SectionTitle}" />
-                    <TextBlock Text="EZ Local will scan this folder and its subfolders for model files. You can skip this and add presets manually."
+                    <TextBlock Text="NoFlagLLM will scan this folder and its subfolders for model files. You can skip this and add presets manually."
                                Style="{StaticResource Muted}" Margin="0,4,0,16" />
 
                     <DockPanel>

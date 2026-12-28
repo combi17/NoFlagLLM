@@ -287,7 +287,7 @@
                             <StackPanel Margin="0,0,24,0">
                                 <TextBlock Text="Minimize to tray on close" FontWeight="SemiBold" />
                                 <TextBlock Style="{StaticResource Muted}" FontSize="13" Margin="0,2,0,0"
-                                           Text="Closing the window hides EZ Local to the tray instead of stopping the server. Use Quit in the tray menu to exit." />
+                                           Text="Closing the window hides NoFlagLLM to the tray instead of stopping the server. Use Quit in the tray menu to exit." />
                             </StackPanel>
                         </DockPanel>
                     </Border>

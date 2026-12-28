@@ -29,7 +29,7 @@ public class TrayTests
     [Fact]
     public void Preset_favorite_and_tray_settings_round_trip()
     {
-        var dir = Path.Combine(Path.GetTempPath(), "ezlocal-tray-" + Guid.NewGuid().ToString("N"));
+        var dir = Path.Combine(Path.GetTempPath(), "noflagllm-tray-" + Guid.NewGuid().ToString("N"));
         try
         {
             var presetStore = new PresetStore(Path.Combine(dir, "presets.json"));

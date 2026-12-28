@@ -5,7 +5,7 @@ namespace EasyModels.Tests;
 /// <summary>PLAN 6.4 and 6.6.</summary>
 public class HistoryTests
 {
-    static string TempFile() => Path.Combine(Path.GetTempPath(), "ez-history-" + Guid.NewGuid().ToString("N") + ".jsonl");
+    static string TempFile() => Path.Combine(Path.GetTempPath(), "noflag-history-" + Guid.NewGuid().ToString("N") + ".jsonl");
 
     [Fact]
     public void Average_counts_only_requests_with_at_least_32_tokens_and_survives_a_reload()

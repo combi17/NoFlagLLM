@@ -1,6 +1,6 @@
-# EZ Local
+# NoFlagLLM
 
-EZ Local is a Windows desktop app that starts local language-model servers from saved presets and shows how fast
+NoFlagLLM is a Windows desktop app that starts local language-model servers from saved presets and shows how fast
 they run. It works with [llama.cpp](https://github.com/ggml-org/llama.cpp)'s `llama-server` and with Strata's
 `strata launch`.
 
@@ -8,7 +8,7 @@ they run. It works with [llama.cpp](https://github.com/ggml-org/llama.cpp)'s `ll
 
 ## Installation
 
-The app is one self-contained `.exe` file of about 74 MB (measured on the 18 December 2026 build). It does not need
+The app is one self-contained `.exe` file of about 74 MB (measured on the 28 December 2026 build). It does not need
 .NET installed to run.
 
 ### Requirements
@@ -23,7 +23,7 @@ The app is one self-contained `.exe` file of about 74 MB (measured on the 18 Dec
 
 ### Option 1: use a built `.exe`
 
-1. Download `EZLocal.exe` from the repository's Releases page, if a release is published there.
+1. Download `NoFlagLLM.exe` from the repository's Releases page, if a release is published there.
 2. Put it in any folder and run it. Windows SmartScreen may warn that the file is unsigned; choose **More info**, then
    **Run anyway**.
 
@@ -37,7 +37,7 @@ The app is one self-contained `.exe` file of about 74 MB (measured on the 18 Dec
    powershell -NoProfile -File publish.ps1
    ```
 
-   The script writes `publish\EZLocal.exe` and prints its size. It refuses to run while that `.exe` is open,
+   The script writes `publish\NoFlagLLM.exe` and prints its size. It refuses to run while that `.exe` is open,
    because Windows locks a running file.
 4. Optional: run the tests.
 
@@ -50,7 +50,7 @@ The app is one self-contained `.exe` file of about 74 MB (measured on the 18 Dec
 
 ### First run
 
-1. Start `EZLocal.exe`. On the first start a four-step guided setup walks you through:
+1. Start `NoFlagLLM.exe`. On the first start a four-step guided setup walks you through:
    - Choosing your main engine (`llama.cpp`, `Strata`, or both) from auto-detected installs (`C:\llama*\llama-server.exe` and Strata's default folder), or browsing to them.
    - Picking your models folder (default `C:\llama\models`; optional).
    - Reviewing `.gguf` files (skipping `mmproj` files) and `.strata` packs found in that folder, each with size and GPU fit tag, and creating presets with sensible defaults (context capped at what fits, GPU offload set to Fit automatically, Flash attention on).
@@ -61,24 +61,24 @@ The app is one self-contained `.exe` file of about 74 MB (measured on the 18 Dec
    key that already exists. **Settings → Server API keys** copies the key for your clients.
 4. Choose **Launch**. The app switches to **Running** and shows the status as `Starting`, then `Loading`, then `Ready`.
 
-The app keeps its files in `%LOCALAPPDATA%\EZLocal`: `settings.json`, `presets.json`, `history.jsonl` and
-`window.json`. They stay on this PC. Set the environment variable `EZLOCAL_DATA` to use another folder.
+The app keeps its files in `%LOCALAPPDATA%\NoFlagLLM`: `settings.json`, `presets.json`, `history.jsonl` and
+`window.json`. They stay on this PC. Set the environment variable `NOFLAGLLM_DATA` to use another folder.
 
 Two command-line options help with shortcuts:
 
 ```powershell
-EZLocal.exe --launch "Qwen3.5-9B-Q6_K"
+NoFlagLLM.exe --launch "Qwen3.5-9B-Q6_K"
 ```
 
 ```powershell
-EZLocal.exe --minimized --launch "Qwen3.5-9B-Q6_K"
+NoFlagLLM.exe --minimized --launch "Qwen3.5-9B-Q6_K"
 ```
 
 ## The problem it solves
 
 Running a local model with llama.cpp or Strata means typing a long command with a dozen flags, for each model and
 each setting you want to try. The commands are easy to mistype and hard to compare, and the terminal shows no summary
-of how fast a model is. EZ Local replaces those commands with presets and puts the numbers on one screen.
+of how fast a model is. NoFlagLLM replaces those commands with presets and puts the numbers on one screen.
 
 ## What it does
 

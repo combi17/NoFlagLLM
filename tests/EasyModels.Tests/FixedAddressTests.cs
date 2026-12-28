@@ -215,7 +215,7 @@ public class FixedAddressTests
     [Fact]
     public void Switch_needs_the_presets_key_and_web_pages_cannot_start_a_model_without_one()
     {
-        const string name = "EZLOCAL_TEST_SWITCH_KEY";
+        const string name = "NOFLAGLLM_TEST_SWITCH_KEY";
         Environment.SetEnvironmentVariable(name, "test-value");
         try
         {
@@ -236,7 +236,7 @@ public class FixedAddressTests
     [Fact]
     public void Settings_round_trips_fixed_address_and_idle_unload()
     {
-        var path = Path.Combine(Path.GetTempPath(), "ezlocal-fixed-" + Guid.NewGuid().ToString("N"), "settings.json");
+        var path = Path.Combine(Path.GetTempPath(), "noflagllm-fixed-" + Guid.NewGuid().ToString("N"), "settings.json");
         var store = new SettingsStore(path);
         store.Save(new AppSettings
         {

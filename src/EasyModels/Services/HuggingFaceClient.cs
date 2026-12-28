@@ -53,7 +53,7 @@ public sealed class HuggingFaceClient : IDisposable
         else
         {
             _http = new HttpClient { Timeout = TimeSpan.FromSeconds(30) };
-            _http.DefaultRequestHeaders.UserAgent.ParseAdd("EZLocal/0.1");
+            _http.DefaultRequestHeaders.UserAgent.ParseAdd("NoFlagLLM/0.1");
             _ownsHttp = true;
         }
     }

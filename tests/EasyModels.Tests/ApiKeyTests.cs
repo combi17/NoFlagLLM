@@ -11,8 +11,8 @@ public class ApiKeyTests
         var a = ApiKeys.NewKey();
         var b = ApiKeys.NewKey();
         Assert.NotEqual(a, b);
-        Assert.Equal(3 + 43, a.Length);
-        Assert.Matches("^ez-[A-Za-z0-9_-]{43}$", a);
+        Assert.Equal(7 + 43, a.Length);
+        Assert.Matches("^noflag-[A-Za-z0-9_-]{43}$", a);
     }
 
     [Fact]

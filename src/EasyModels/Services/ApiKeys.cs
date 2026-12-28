@@ -25,9 +25,9 @@ public static class ApiKeys
         .Where(n => !string.IsNullOrEmpty(n)).Select(n => n!)
         .Distinct(StringComparer.OrdinalIgnoreCase).ToList();
 
-    /// <summary>32 random bytes from the OS generator, as URL-safe base64 (43 characters), prefixed "ez-".</summary>
+    /// <summary>32 random bytes from the OS generator, as URL-safe base64 (43 characters), prefixed "noflag-".</summary>
     public static string NewKey() =>
-        "ez-" + Convert.ToBase64String(RandomNumberGenerator.GetBytes(32)).TrimEnd('=').Replace('+', '-').Replace('/', '_');
+        "noflag-" + Convert.ToBase64String(RandomNumberGenerator.GetBytes(32)).TrimEnd('=').Replace('+', '-').Replace('/', '_');
 
     /// <summary>Saves a new key as a user environment variable, unless one is already set. Returns whether it created one.</summary>
     public static bool CreateIfMissing(string name)

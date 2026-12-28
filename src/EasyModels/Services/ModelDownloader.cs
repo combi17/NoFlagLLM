@@ -234,7 +234,7 @@ public static class ModelDownloader
     static HttpClient CreateClient()
     {
         var c = new HttpClient { Timeout = Timeout.InfiniteTimeSpan };
-        c.DefaultRequestHeaders.UserAgent.ParseAdd("EZLocal/0.1");
+        c.DefaultRequestHeaders.UserAgent.ParseAdd("NoFlagLLM/0.1");
         return c;
     }
 

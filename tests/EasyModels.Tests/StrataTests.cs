@@ -50,7 +50,7 @@ public class LaunchCheckTests
     [Fact]
     public async Task A_missing_api_key_variable_is_reported_before_anything_starts()
     {
-        var exe = Path.Combine(Path.GetTempPath(), "ez-fake-strata.cmd");
+        var exe = Path.Combine(Path.GetTempPath(), "noflag-fake-strata.cmd");
         File.WriteAllText(exe, "@echo off\r\n");
         try
         {
